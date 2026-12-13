@@ -1,0 +1,4 @@
+__pycache__/
+results_*.json
+steppot_*.npz
+log_*.txt
